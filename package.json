@@ -1,0 +1,26 @@
+{
+  "name": "calculatrice",
+  "version": "1.0.0",
+  "description": "Application calculatrice Node.js + Express",
+  "main": "index.js",
+  "scripts": {
+    "start": "node serveur.js",
+    "test": "jest --runInBand",
+    "build": "echo Build OK"
+  },
+  "keywords": [
+    "calculatrice",
+    "express",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.1.0"
+  }
+}
